@@ -1,11 +1,24 @@
-# Umair — Senior Mobile Developer Portfolio
+# Umair Ahmed — Portfolio
 
-Modern, high-performance portfolio website for Umair ([umair.dev](https://www.umair.dev)), Senior Mobile Developer specializing in React Native.
+Personal portfolio for Umair Ahmed ([umair.dev](https://umair.dev)), Senior Mobile Application Engineer at Hive, building React Native apps and React web apps.
 
 ## Features
-- **Modern Dark Aesthetic**: Subdued dark palette with glassmorphism and metallic accents.
-- **Interactive 3D Hero**: Three.js deformed sphere with smooth noise and mouse parallax.
-- **Experience Timeline**: Highlighting roles at Hive, AND Digital, and more with active status indicator.
-- **Skills Showcase**: React Native, iOS, Android, TypeScript, and state management expertise.
-- **Contact Integration**: Pre-filled email inquiries via client-side mailto integration.
-- **Automated Deployment**: GitHub Actions workflow directly deploying to Firebase Hosting on merge to `master`.
+
+- **Dark design with a visitor-chosen accent** — five accent colours (coral by default), picked from the header, mobile menu, command palette or the phone demo, and remembered between visits.
+- **Live component playground** — an interactive design-system concept in a phone frame: accent, corner radius, density, button variants and dark/light preview with a live token readout.
+- **Command palette** — ⌘K / Ctrl+K to jump around the site and switch accent.
+- **Selected work, experience, skills and colleague recommendations.**
+- **Contact** — visible email address with copy button; the form composes a pre-filled email in the visitor's own mail app (mailto), there is no server-side form handler.
+
+## Structure
+
+Static site, no build step:
+
+- `index.html` — page markup (the small inline script restores the saved accent before first paint)
+- `styles.css` — all styling
+- `script.js` — accent picker, component playground, command palette, menu and form
+- `llms.txt`, `ai-catalog.json`, `robots.txt`, `sitemap.xml`, `og-image.png` — metadata
+
+## Deployment
+
+Pushing to `master` triggers the GitHub Actions workflow, which copies the root site files into `public/` and deploys to Firebase Hosting (project `umair-dev-site`).

@@ -1,377 +1,650 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Umair — Senior Mobile Developer | React Native Specialist</title>
-  <meta name="description" content="Umair is a Senior Mobile Developer specializing in React Native, crafting exceptional cross-platform mobile experiences for millions of users." />
-  <meta name="keywords" content="Umair, Mobile Developer, React Native, iOS, Android, Portfolio" />
-  <meta name="author" content="Umair" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Umair — Senior Mobile Developer" />
-  <meta property="og:description" content="Crafting exceptional mobile experiences with React Native. 8+ years of experience, 50+ apps delivered." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://umair.dev/" />
-  <meta property="og:image" content="https://umair.dev/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Umair — Senior Mobile Developer & React Native Specialist" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Umair — Senior Mobile Developer" />
-  <meta name="twitter:description" content="Crafting exceptional mobile experiences with React Native." />
-  <meta name="twitter:image" content="https://umair.dev/og-image.png" />
-  <meta name="twitter:image:alt" content="Umair — Senior Mobile Developer & React Native Specialist" />
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" />
-  </noscript>
-
-  <!-- Canonical -->
-  <link rel="canonical" href="https://umair.dev/" />
-
-  <!-- Agentic Resource Discovery -->
-  <link rel="ard" href="https://umair.dev/.well-known/ard.json" />
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="alternate icon" type="image/x-icon" href="favicon.ico" />
-
-  <!-- Preload & Stylesheet -->
-  <link rel="preload" href="styles.css" as="style" />
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<title>Umair Ahmed — Senior Engineer | React Native &amp; React</title>
+<meta name="description" content="Umair Ahmed is a Leeds-based Senior Mobile Application Engineer at Hive, building mobile and web products with React Native and React. 8+ years, 50+ apps, 10M+ users reached." />
+<link rel="canonical" href="https://umair.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Umair Ahmed — Senior Engineer, React Native &amp; React" />
+<meta property="og:description" content="Senior engineer building mobile and web products with React Native and React, used at scale. Currently at Hive, based in Leeds, England." />
+<meta property="og:url" content="https://umair.dev/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:creator" content="@umair170" />
+<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0b0d'/%3E%3Ctext x='30' y='44' font-family='Arial,sans-serif' font-size='38' font-weight='800' fill='%23f4f4f0' text-anchor='middle'%3Eu%3C/text%3E%3Ccircle cx='47' cy='42' r='5' fill='%23ff7a59'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<script>
+/* Restore the visitor's accent before first paint (guarded: sandboxed iframes may block storage). */
+try {
+  var savedAccent = window.localStorage.getItem("umair.dev-accent");
+  if (["coral","lime","powder","violet","amber"].indexOf(savedAccent) !== -1) {
+    document.documentElement.setAttribute("data-accent", savedAccent);
+  }
+} catch (e) { /* storage unavailable: coral default applies */ }
+</script>
+<link rel="stylesheet" href="styles.css?v=2026-12-19" />
 </head>
 <body>
-  <!-- ====== NAVIGATION ====== -->
-  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
-    <div class="nav-container">
-      <a href="#hero" class="nav-logo" aria-label="Umair — Home">
-        <span class="logo-text">Umair</span><span class="logo-dot">.</span>
-      </a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-      </button>
-      <ul class="nav-menu" id="navMenu" role="menubar">
-        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
-        <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
-        <li role="none"><a href="#experience" class="nav-link" role="menuitem">Experience</a></li>
-        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
-      </ul>
+<header class="site">
+  <div class="wrap header-in">
+    <a class="wordmark" href="#top" aria-label="Umair Ahmed — home">umair<span class="dot">.</span><small>Ahmed · Mobile</small></a>
+    <nav class="main" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#notes">Notes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="accent-picker" role="group" aria-label="Accent colour">
+      <button class="accent-dot" type="button" style="--sw:#ff7a59;--sw-ink:#1a0d08" data-accent-id="coral" aria-label="Accent colour: Coral" title="Coral" aria-pressed="true"></button>
+      <button class="accent-dot" type="button" style="--sw:#c6f24e;--sw-ink:#171d05" data-accent-id="lime" aria-label="Accent colour: Lime" title="Lime" aria-pressed="false"></button>
+      <button class="accent-dot" type="button" style="--sw:#a9c6e4;--sw-ink:#0c1826" data-accent-id="powder" aria-label="Accent colour: Powder blue" title="Powder blue" aria-pressed="false"></button>
+      <button class="accent-dot" type="button" style="--sw:#b388ff;--sw-ink:#1d1038" data-accent-id="violet" aria-label="Accent colour: Violet" title="Violet" aria-pressed="false"></button>
+      <button class="accent-dot" type="button" style="--sw:#ffb454;--sw-ink:#221203" data-accent-id="amber" aria-label="Accent colour: Amber" title="Amber" aria-pressed="false"></button>
     </div>
+    <button class="kbd-btn" id="paletteOpen" type="button" aria-haspopup="dialog" aria-label="Open command palette">
+      <span aria-hidden="true">⌘K</span><span class="kbd-text">Jump to…</span>
+    </button>
+    <button class="burger" id="menuOpen" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="mm-head">
+    <span class="wordmark">umair<span class="dot">.</span></span>
+    <button class="mm-close" id="menuClose" type="button" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav aria-label="Mobile">
+    <a href="#work">Work <span class="idx">01</span></a>
+    <a href="#experience">Experience <span class="idx">02</span></a>
+    <a href="#skills">Skills <span class="idx">03</span></a>
+    <a href="#about">About <span class="idx">04</span></a>
+    <a href="#notes">Notes <span class="idx">05</span></a>
+    <a href="#contact">Contact <span class="idx">06</span></a>
   </nav>
+  <div class="mm-accent">
+    <span class="mm-accent-label" id="mmAccentLabel">Accent colour</span>
+    <div class="mm-swatches" role="group" aria-labelledby="mmAccentLabel">
+      <button class="mm-swatch" type="button" style="--sw:#ff7a59;--sw-ink:#1a0d08" data-accent-id="coral" aria-label="Accent colour: Coral" aria-pressed="true"><span class="mm-dot" aria-hidden="true"></span>Coral</button>
+      <button class="mm-swatch" type="button" style="--sw:#c6f24e;--sw-ink:#171d05" data-accent-id="lime" aria-label="Accent colour: Lime" aria-pressed="false"><span class="mm-dot" aria-hidden="true"></span>Lime</button>
+      <button class="mm-swatch" type="button" style="--sw:#a9c6e4;--sw-ink:#0c1826" data-accent-id="powder" aria-label="Accent colour: Powder blue" aria-pressed="false"><span class="mm-dot" aria-hidden="true"></span>Powder</button>
+      <button class="mm-swatch" type="button" style="--sw:#b388ff;--sw-ink:#1d1038" data-accent-id="violet" aria-label="Accent colour: Violet" aria-pressed="false"><span class="mm-dot" aria-hidden="true"></span>Violet</button>
+      <button class="mm-swatch" type="button" style="--sw:#ffb454;--sw-ink:#221203" data-accent-id="amber" aria-label="Accent colour: Amber" aria-pressed="false"><span class="mm-dot" aria-hidden="true"></span>Amber</button>
+    </div>
+  </div>
+  <p class="mm-foot">Say hello — <a href="mailto:hello@umair.dev">hello@umair.dev</a></p>
+</div>
 
-  <!-- ====== HERO ====== -->
-  <section class="hero" id="hero" aria-label="Hero introduction">
-    <div class="hero-bg">
-      <canvas id="blob-canvas" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;"></canvas>
-      <div class="grid-overlay"></div>
-    </div>
-    <div class="hero-content">
-      <p class="hero-greeting">Hello, World! 👋</p>
-      <h1 class="hero-title">
-        Hi, I'm <span class="gradient-text">Umair</span>
-      </h1>
-      <div class="hero-subtitle">
-        <span class="typing-prefix">Senior </span><span class="typing-text" id="typingText">Mobile Developer</span><span class="typing-cursor">|</span>
+<main id="top">
+  <!-- ================= HERO ================= -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">
+          <img src="data:image/jpeg;base64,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" alt="" width="28" height="28" />
+          <span class="pulse" aria-hidden="true"></span>
+          Senior Mobile Application Engineer · Hive
+        </span>
+        <h1>Hi, I&rsquo;m <span class="name">Umair&nbsp;Ahmed</span><span class="accent">.</span></h1>
+        <p class="hero-role">Senior Mobile Application Engineer @ Hive <span class="sep" aria-hidden="true">/</span> React Native &amp; React</p>
+        <p class="hero-lede">
+          I build mobile and web products with React Native and React, used at
+          scale — clean architecture, interfaces that feel native on every surface,
+          and the testing and release pipelines that let teams ship with confidence.
+        </p>
+        <p class="hero-meta">
+          <span><b>Based</b> Leeds, England, UK</span>
+          <span><b>Now</b> Hive (Centrica Hive) · Remote, UK</span>
+          <span><b>Since</b> 2017</span>
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#work">See my work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="stats" aria-label="Career highlights">
+          <div class="stat"><div class="num">8<em>+</em></div><div class="lbl">Years building products</div></div>
+          <div class="stat"><div class="num">50<em>+</em></div><div class="lbl">Apps delivered</div></div>
+          <div class="stat"><div class="num">10M<em>+</em></div><div class="lbl">Users reached</div></div>
+        </div>
       </div>
-      <p class="hero-tagline">Crafting exceptional mobile experiences with React Native</p>
-      <div class="hero-cta">
-        <a href="#experience" class="btn btn-primary">
-          <span>View Experience</span>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </a>
-        <a href="#contact" class="btn btn-glass">
-          <span>Get In Touch</span>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        </a>
-      </div>
-    </div>
-    <div class="scroll-indicator" aria-hidden="true">
-      <div class="scroll-mouse">
-        <div class="scroll-dot"></div>
-      </div>
-      <span class="scroll-text">Scroll Down</span>
-    </div>
-  </section>
 
-  <!-- ====== ABOUT ====== -->
-  <section class="section about" id="about" aria-label="About Me">
-    <div class="container">
-      <h2 class="section-title reveal">
-        <span class="gradient-text">About Me</span>
-      </h2>
-      <div class="about-grid">
-        <div class="about-card glass-card reveal">
-          <div class="about-avatar">
-            <div class="avatar-ring">
-              <div class="avatar-inner">
-                <span class="avatar-emoji">👨‍💻</span>
+      <div class="phone-zone">
+        <div class="phone" role="group" aria-label="Interactive demo: a design-system component playground built for this site">
+          <div class="phone-screen" id="phoneScreen">
+            <div class="notch" aria-hidden="true"></div>
+            <div class="phone-status" aria-hidden="true">
+              <span id="phoneClock">09:41</span>
+              <span class="bars"><i style="height:5px"></i><i style="height:8px"></i><i style="height:11px"></i><i style="height:14px"></i></span>
+            </div>
+            <div class="phone-hello">
+              <div class="hi">Component playground</div>
+              <div class="sub">Live demo — a concept built for this site.</div>
+            </div>
+            <div class="demo-preview" id="demoPreview" data-theme="dark" data-variant="solid">
+              <div class="preview-card">
+                <span class="preview-badge">Design system</span>
+                <div class="preview-title">One set, every surface</div>
+                <p class="preview-text">Buttons, inputs and badges, in sync on web and mobile.</p>
+                <label class="preview-field">
+                  <input type="email" placeholder="you@company.com" aria-label="Email" autocomplete="off" />
+                </label>
+                <button class="preview-btn" id="previewBtn" type="button">Get started</button>
               </div>
             </div>
-          </div>
-          <p class="about-text">
-            I'm a Senior Mobile Developer with <strong>8+ years of experience</strong> building high-performance, cross-platform mobile applications. Specializing in React Native, I've delivered apps that serve <strong>millions of users</strong> across iOS and Android platforms. I'm passionate about clean architecture, beautiful UIs, and creating seamless user experiences.
-          </p>
-        </div>
-        <div class="stats-grid">
-          <div class="stat-card glass-card reveal" data-delay="0">
-            <span class="stat-number" data-target="8">0</span><span class="stat-plus">+</span>
-            <span class="stat-label">Years Experience</span>
-          </div>
-          <div class="stat-card glass-card reveal" data-delay="100">
-            <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
-            <span class="stat-label">Apps Delivered</span>
-          </div>
-          <div class="stat-card glass-card reveal" data-delay="200">
-            <span class="stat-number" data-target="10">0</span><span class="stat-suffix">M+</span>
-            <span class="stat-label">Users Reached</span>
-          </div>
-          <div class="stat-card glass-card reveal" data-delay="300">
-            <span class="stat-icon">⭐</span><span class="stat-number" data-target="5">0</span>
-            <span class="stat-label">Average Rating</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ====== SKILLS ====== -->
-  <section class="section skills" id="skills" aria-label="Skills and Expertise">
-    <div class="container">
-      <h2 class="section-title reveal">
-        <span class="gradient-text">Skills & Expertise</span>
-      </h2>
-      <p class="section-subtitle reveal">Technologies and tools I use to bring ideas to life</p>
-      <div class="skills-grid">
-        <!-- Primary Skill -->
-        <div class="skill-card glass-card skill-primary reveal" data-delay="0">
-          <div class="skill-icon-wrap">
-            <svg class="skill-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="50" cy="50" r="12" stroke="#61DAFB" stroke-width="3"/>
-              <ellipse cx="50" cy="50" rx="45" ry="17" stroke="#61DAFB" stroke-width="2.5" transform="rotate(0 50 50)"/>
-              <ellipse cx="50" cy="50" rx="45" ry="17" stroke="#61DAFB" stroke-width="2.5" transform="rotate(60 50 50)"/>
-              <ellipse cx="50" cy="50" rx="45" ry="17" stroke="#61DAFB" stroke-width="2.5" transform="rotate(120 50 50)"/>
-            </svg>
-          </div>
-          <h3 class="skill-name">React Native</h3>
-          <p class="skill-desc">Building cross-platform mobile apps with native performance</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
-        </div>
-        <!-- Skill Cards -->
-        <div class="skill-card glass-card reveal" data-delay="50">
-          <div class="skill-icon-wrap">
-            <svg class="skill-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-              <rect x="15" y="15" width="45" height="45" rx="8" fill="#F7DF1E" />
-              <text x="37.5" y="46" font-family="'Inter', sans-serif" font-size="24" font-weight="800" fill="#000" text-anchor="middle">JS</text>
-              <rect x="40" y="40" width="45" height="45" rx="8" fill="#3178C6" stroke="#222" stroke-width="4" />
-              <text x="62.5" y="71" font-family="'Inter', sans-serif" font-size="24" font-weight="800" fill="#FFF" text-anchor="middle">TS</text>
-            </svg>
-          </div>
-          <h3 class="skill-name">JavaScript / TypeScript</h3>
-          <p class="skill-desc">Modern ES6+, TypeScript for type-safe development</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
-        </div>
-        <div class="skill-card glass-card reveal" data-delay="100">
-          <div class="skill-icon-wrap">
-            <span class="skill-emoji">📱</span>
-          </div>
-          <h3 class="skill-name">iOS & Android</h3>
-          <p class="skill-desc">Native modules, platform-specific optimizations</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
-        </div>
-        <div class="skill-card glass-card reveal" data-delay="150">
-          <div class="skill-icon-wrap">
-            <span class="skill-emoji">🔄</span>
-          </div>
-          <h3 class="skill-name">State Management</h3>
-          <p class="skill-desc">Redux, MobX, Context API, Zustand</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-        </div>
-        <div class="skill-card glass-card reveal" data-delay="200">
-          <div class="skill-icon-wrap">
-            <span class="skill-emoji">🎨</span>
-          </div>
-          <h3 class="skill-name">UI/UX Design</h3>
-          <p class="skill-desc">Pixel-perfect implementations, animations, gestures</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-        </div>
-        <div class="skill-card glass-card reveal" data-delay="250">
-          <div class="skill-icon-wrap">
-            <span class="skill-emoji">🔗</span>
-          </div>
-          <h3 class="skill-name">Backend Integration</h3>
-          <p class="skill-desc">REST APIs, GraphQL, Firebase, WebSockets</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
-        </div>
-        <div class="skill-card glass-card reveal" data-delay="300">
-          <div class="skill-icon-wrap">
-            <span class="skill-emoji">🚀</span>
-          </div>
-          <h3 class="skill-name">CI/CD & Testing</h3>
-          <p class="skill-desc">Jest, Detox, Fastlane, GitHub Actions</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
-        </div>
-        <div class="skill-card glass-card reveal" data-delay="350">
-          <div class="skill-icon-wrap">
-            <span class="skill-emoji">⚡</span>
-          </div>
-          <h3 class="skill-name">Performance</h3>
-          <p class="skill-desc">Profiling, optimization, memory management</p>
-          <div class="skill-bar"><div class="skill-fill" data-width="89"></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-
-  <!-- ====== EXPERIENCE ====== -->
-  <section class="section experience" id="experience" aria-label="Professional Experience">
-    <div class="container">
-      <h2 class="section-title reveal">
-        <span class="gradient-text">Professional Journey</span>
-      </h2>
-      <p class="section-subtitle reveal">My career path and milestones</p>
-      <div class="timeline">
-        <div class="timeline-line"></div>
-        <!-- Item 1 -->
-        <div class="timeline-item timeline-item-current reveal" data-delay="0">
-          <div class="timeline-dot">
-            <div class="timeline-dot-inner"></div>
-          </div>
-          <div class="timeline-card glass-card">
-            <span class="timeline-date">May 2025 — Present</span>
-            <span class="current-badge">Current</span>
-            <h3 class="timeline-role">Senior Mobile Application Engineer</h3>
-            <p class="timeline-company">Hive <span class="timeline-location">• Remote, United Kingdom</span></p>
-          </div>
-        </div>
-        <!-- Item 2 -->
-        <div class="timeline-item reveal" data-delay="100">
-          <div class="timeline-dot">
-            <div class="timeline-dot-inner"></div>
-          </div>
-          <div class="timeline-card glass-card">
-            <span class="timeline-date">Jul 2020 — May 2025</span>
-            <h3 class="timeline-role">Product Developer</h3>
-            <p class="timeline-company">AND Digital <span class="timeline-location">• Leeds, Hybrid</span></p>
-            <p class="timeline-desc"><strong>Skills:</strong> TypeScript, Front-End Development, and +24 skills.</p>
-          </div>
-        </div>
-        <!-- Item 3 -->
-        <div class="timeline-item reveal" data-delay="200">
-          <div class="timeline-dot">
-            <div class="timeline-dot-inner"></div>
-          </div>
-          <div class="timeline-card glass-card">
-            <span class="timeline-date">Nov 2018 — Jul 2020</span>
-            <h3 class="timeline-role">Associate</h3>
-            <p class="timeline-company">AND Digital <span class="timeline-location">• Leeds, West Yorkshire</span></p>
-            <p class="timeline-desc"><strong>Skills:</strong> Test-Driven Development, REST APIs, and +22 skills.</p>
-          </div>
-        </div>
-        <!-- Item 4 -->
-        <div class="timeline-item reveal" data-delay="300">
-          <div class="timeline-dot">
-            <div class="timeline-dot-inner"></div>
-          </div>
-          <div class="timeline-card glass-card">
-            <span class="timeline-date">Mar 2018 — Nov 2018</span>
-            <h3 class="timeline-role">NodeJS / ReactJs Developer</h3>
-            <p class="timeline-company">The Distance | UK App Developers <span class="timeline-location">• York, United Kingdom</span></p>
-            <p class="timeline-desc"><strong>Skills:</strong> Test-Driven Development, REST APIs and +17 skills.</p>
-          </div>
-        </div>
-        <!-- Item 5 -->
-        <div class="timeline-item reveal" data-delay="400">
-          <div class="timeline-dot">
-            <div class="timeline-dot-inner"></div>
-          </div>
-          <div class="timeline-card glass-card">
-            <span class="timeline-date">Aug 2017 — Feb 2018</span>
-            <h3 class="timeline-role">Software Developer (Trainee)</h3>
-            <p class="timeline-company">Northcoders <span class="timeline-location">• Manchester, United Kingdom</span></p>
-            <p class="timeline-desc"><strong>Skills:</strong> Test-Driven Development, REST APIs and +17 skills.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ====== CONTACT ====== -->
-  <section class="section contact" id="contact" aria-label="Contact">
-    <div class="container">
-      <h2 class="section-title reveal">
-        <span class="gradient-text">Let's Work Together</span>
-      </h2>
-      <p class="section-subtitle reveal">Have a project in mind? I'd love to hear about it.</p>
-      <div class="contact-grid">
-        <form class="contact-form glass-card reveal" id="contactForm" aria-label="Contact form" novalidate>
-          <div class="form-group">
-            <label for="name" class="form-label">Your Name</label>
-            <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required autocomplete="name" />
-          </div>
-          <div class="form-group">
-            <label for="email" class="form-label">Your Email</label>
-            <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required autocomplete="email" />
-          </div>
-          <div class="form-group">
-            <label for="message" class="form-label">Your Message</label>
-            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project..." rows="5" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            <span>Send Message</span>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-          </button>
-          <div class="form-success" id="formSuccess" aria-live="polite">
-            <span class="success-icon">✅</span>
-            <p>Thank you! Your message has been sent.</p>
-          </div>
-        </form>
-        <div class="contact-info reveal" data-delay="100">
-          <div class="contact-info-card glass-card">
-            <h3 class="contact-info-title">Get in touch</h3>
-            <p class="contact-info-text">Feel free to reach out through the form or connect with me on social media. I'm always open to discussing new projects and opportunities.</p>
-            <div class="social-links">
-              <a href="https://github.com/ahmedu007" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-              </a>
-              <a href="https://linkedin.com/in/umair170" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              </a>
-              <a href="https://x.com/umair170" class="social-link" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-              </a>
-              <a href="mailto:hello@umair.dev" class="social-link" aria-label="Email" target="_blank" rel="noopener noreferrer">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              </a>
+            <div class="phone-tabs" role="tablist" aria-label="Playground panels">
+              <button type="button" role="tab" id="tabControls" aria-controls="panelControls" aria-selected="true">Controls</button>
+              <button type="button" role="tab" id="tabTokens" aria-controls="panelTokens" aria-selected="false" tabindex="-1">Tokens</button>
             </div>
+            <div class="phone-panel-wrap">
+            <div class="phone-panel" id="panelControls" role="tabpanel" aria-labelledby="tabControls">
+            <div class="demo-controls">
+              <div class="control-block">
+                <span class="control-label" id="accentLabel"><span>Accent</span><output id="accentOut">Coral</output></span>
+                <div class="swatches" role="group" aria-labelledby="accentLabel">
+                  <button class="swatch" type="button" style="--sw:#ff7a59;--sw-ink:#1a0d08" data-accent-id="coral" aria-label="Accent colour: Coral" aria-pressed="true"></button>
+                  <button class="swatch" type="button" style="--sw:#c6f24e;--sw-ink:#171d05" data-accent-id="lime" aria-label="Accent colour: Lime" aria-pressed="false"></button>
+                  <button class="swatch" type="button" style="--sw:#a9c6e4;--sw-ink:#0c1826" data-accent-id="powder" aria-label="Accent colour: Powder blue" aria-pressed="false"></button>
+                  <button class="swatch" type="button" style="--sw:#b388ff;--sw-ink:#1d1038" data-accent-id="violet" aria-label="Accent colour: Violet" aria-pressed="false"></button>
+                  <button class="swatch" type="button" style="--sw:#ffb454;--sw-ink:#221203" data-accent-id="amber" aria-label="Accent colour: Amber" aria-pressed="false"></button>
+                </div>
+              </div>
+              <div class="control-block">
+                <label class="control-label" for="radiusRange"><span>Corner radius</span><output id="radiusOut" for="radiusRange">18px</output></label>
+                <input type="range" id="radiusRange" min="0" max="28" step="2" value="18" />
+              </div>
+              <div class="control-cols">
+                <div class="control-block">
+                  <span class="control-label" id="densityLabel">Density</span>
+                  <div class="seg" role="group" aria-labelledby="densityLabel" data-control="density">
+                    <button type="button" data-value="comfortable" aria-pressed="true">Regular</button>
+                    <button type="button" data-value="compact" aria-pressed="false">Compact</button>
+                  </div>
+                </div>
+                <div class="control-block">
+                  <span class="control-label" id="themeLabel">Preview</span>
+                  <div class="seg" role="group" aria-labelledby="themeLabel" data-control="theme">
+                    <button type="button" data-value="dark" aria-pressed="true">Dark</button>
+                    <button type="button" data-value="light" aria-pressed="false">Light</button>
+                  </div>
+                </div>
+              </div>
+              <div class="control-block">
+                <span class="control-label" id="variantLabel">Button variant</span>
+                <div class="seg" role="group" aria-labelledby="variantLabel" data-control="variant">
+                  <button type="button" data-value="solid" aria-pressed="true">Solid</button>
+                  <button type="button" data-value="outline" aria-pressed="false">Outline</button>
+                  <button type="button" data-value="soft" aria-pressed="false">Soft</button>
+                </div>
+              </div>
+            </div>
+            </div>
+            <div class="phone-panel" id="panelTokens" role="tabpanel" aria-labelledby="tabTokens" hidden>
+              <div class="token-readout" aria-label="Live design token readout">
+                <div class="token-row"><span class="token-key">color.accent</span><span class="token-val" id="tokAccent">#ff7a59</span></div>
+                <div class="token-row"><span class="token-key">radius.card</span><span class="token-val" id="tokRadius">18px</span></div>
+                <div class="token-row"><span class="token-key">space.md</span><span class="token-val" id="tokSpace">16px</span></div>
+                <div class="token-row"><span class="token-key">button.variant</span><span class="token-val" id="tokVariant">solid</span></div>
+                <div class="token-row"><span class="token-key">preview.theme</span><span class="token-val" id="tokTheme">dark</span></div>
+              </div>
+              <p class="token-note">These values update live as you play with the controls. In a real design system, tokens like these are the single source of truth: change one value and every button, input and badge follows, on web and mobile alike.</p>
+            </div>
+            </div>
+            <div class="phone-home" aria-hidden="true"></div>
+          </div>
+        </div>
+        <p class="phone-caption"><b>Try it</b> — pick an accent and the whole site follows, or use the accent picker in the header. Radius and variant shape the preview; tokens live in the Tokens tab.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= WORK ================= -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="sec-idx">01</span><h2>Selected work</h2></div>
+      <p class="sec-lede reveal">
+        Eight years across a product team, a digital consultancy serving numerous
+        clients, and an app agency — plus React training along the way. The
+        through-line: React and React Native products that have to feel native,
+        perform under real-world load, and keep shipping.
+      </p>
+      <div class="work-grid">
+        <article class="work-card reveal">
+          <div class="work-visual" aria-hidden="true">
+            <svg viewBox="0 0 120 150" fill="none" stroke="rgba(244,244,240,.55)" stroke-width="2">
+              <rect x="28" y="8" width="64" height="134" rx="14"/>
+              <circle cx="60" cy="62" r="24" style="stroke:var(--accent)"/>
+              <path d="M60 48v14l9 6" style="stroke:var(--accent)" stroke-linecap="round"/>
+              <path d="M42 106h36M42 118h24" stroke-linecap="round"/>
+              <circle cx="60" cy="132" r="2.5" style="fill:var(--accent)" stroke="none"/>
+            </svg>
+          </div>
+          <span class="work-sector">Product engineering · Mobile</span>
+          <h3>Hive</h3>
+          <div class="work-role">Senior Mobile Application Engineer · May 2025 — Present</div>
+          <p>
+            Senior mobile engineering at Centrica Hive Limited — React Native across
+            iOS and Android, with the reliability, performance and release discipline
+            a product used at scale demands.
+          </p>
+          <div class="tag-row">
+            <span class="tag">React Native</span><span class="tag">TypeScript</span>
+            <span class="tag">Performance</span><span class="tag">iOS &amp; Android</span>
+          </div>
+        </article>
+
+        <article class="work-card featured reveal">
+          <div class="work-visual" aria-hidden="true">
+            <svg viewBox="0 0 150 150" fill="none" stroke="rgba(244,244,240,.55)" stroke-width="2">
+              <rect x="8" y="34" width="92" height="72" rx="10"/>
+              <path d="M8 52h92"/>
+              <circle cx="19" cy="43" r="2.5" style="fill:var(--accent)" stroke="none"/>
+              <circle cx="29" cy="43" r="2.5" fill="rgba(244,244,240,.4)" stroke="none"/>
+              <path d="M20 68h44M20 80h32" stroke-linecap="round"/>
+              <rect x="20" y="90" width="26" height="10" rx="5" style="stroke:var(--accent)"/>
+              <rect x="92" y="18" width="48" height="104" rx="12" style="stroke:var(--accent)"/>
+              <path d="M103 44h26M103 57h26M103 70h16" stroke-linecap="round"/>
+              <rect x="103" y="84" width="26" height="16" rx="5" style="stroke:var(--accent)"/>
+            </svg>
+          </div>
+          <span class="work-sector">Consultancy · Numerous clients</span>
+          <h3>AND Digital</h3>
+          <div class="work-role">Associate → Product Developer · Nov 2018 — May 2025</div>
+          <p>
+            Nearly seven years at AND Digital working for numerous clients — Sky
+            was one of them. It was never just React Native: I built numerous React
+            web apps alongside mobile apps and internal apps and tools, and
+            conducted React training for engineers across the business.
+          </p>
+          <div class="tag-row">
+            <span class="tag">React</span><span class="tag">React Native</span>
+            <span class="tag">Internal tools</span><span class="tag">React training</span>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <div class="work-visual" aria-hidden="true">
+            <svg viewBox="0 0 120 150" fill="none" stroke="rgba(244,244,240,.55)" stroke-width="2">
+              <circle cx="60" cy="58" r="30"/>
+              <circle cx="60" cy="58" r="17" style="stroke:var(--accent)"/>
+              <circle cx="60" cy="58" r="4" style="fill:var(--accent)" stroke="none"/>
+              <path d="M28 116h64M40 130h40" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="work-sector">One client among many · Via AND Digital</span>
+          <h3>Sky</h3>
+          <div class="work-role">Senior developer · One of numerous AND Digital client engagements</div>
+          <p>
+            Sky was one of the numerous clients I worked with at AND Digital —
+            an engagement spanning multiple agile teams, where colleagues describe
+            me as a core part of the group, instrumental in getting new team
+            members up to speed and helping others deliver.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Client delivery</span><span class="tag">Agile teams</span>
+            <span class="tag">Mentoring</span>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <div class="work-visual" aria-hidden="true">
+            <svg viewBox="0 0 120 150" fill="none" stroke="rgba(244,244,240,.55)" stroke-width="2">
+              <rect x="10" y="42" width="100" height="72" rx="10"/>
+              <path d="M10 60h100" />
+              <circle cx="20" cy="51" r="2.5" style="fill:var(--accent)" stroke="none"/>
+              <circle cx="30" cy="51" r="2.5" fill="rgba(244,244,240,.4)" stroke="none"/>
+              <path d="M40 80l-10 10 10 10M80 80l10 10-10 10M66 76l-10 28" style="stroke:var(--accent)" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="work-sector">Agency · Web &amp; apps</span>
+          <h3>The Distance</h3>
+          <div class="work-role">Node.js / React Developer · Mar — Nov 2018</div>
+          <p>
+            Agency delivery in York: building the web services and React front ends
+            behind client apps, where shipping on schedule for many clients at once
+            is the job.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Node.js</span><span class="tag">React</span>
+            <span class="tag">REST APIs</span><span class="tag">TDD</span>
+          </div>
+        </article>
+        <article class="work-card training reveal">
+          <div class="work-visual" aria-hidden="true">
+            <svg viewBox="0 0 150 150" fill="none" stroke="rgba(244,244,240,.55)" stroke-width="2">
+              <rect x="18" y="20" width="114" height="84" rx="10"/>
+              <path d="M34 84l22-26 17 15 27-34" style="stroke:var(--accent)" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="34" cy="84" r="3" style="fill:var(--accent)" stroke="none"/>
+              <circle cx="100" cy="39" r="3" style="fill:var(--accent)" stroke="none"/>
+              <path d="M75 104v16M52 136l23-16 23 16" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="work-sector">Teaching · Mentoring</span>
+          <h3>React training</h3>
+          <div class="work-role">Conducted at AND Digital</div>
+          <p>
+            At AND Digital I also conducted React training — helping engineers get
+            productive in React and React Native, and levelling up how teams built
+            for web and mobile. Teaching it is still one of the fastest ways I
+            know to sharpen my own craft.
+          </p>
+          <div class="tag-row">
+            <span class="tag">React training</span><span class="tag">Mentoring</span>
+            <span class="tag">Code reviews</span><span class="tag">Onboarding</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section class="section alt" id="experience">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="sec-idx">02</span><h2>Experience</h2></div>
+      <p class="sec-lede reveal">From intensive training in Manchester to senior product engineering — the full path, no filler.</p>
+      <div class="timeline">
+        <article class="job reveal">
+          <div class="job-when">May 2025 — <span class="now">Present</span><br /><span class="job-where">Remote, United Kingdom</span></div>
+          <div>
+            <h3>Senior Mobile Application Engineer · <span class="co">Hive</span></h3>
+            <ul>
+              <li>Senior Mobile Application Engineer at Centrica Hive Limited, building with React Native across iOS and Android.</li>
+              <li>Focused on performance, reliability and interface quality for a mobile product used at scale.</li>
+              <li>Deep interest in end-to-end testing architecture — mock servers, CI gating and release confidence at scale.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job reveal">
+          <div class="job-when">Jul 2020 — May 2025<br /><span class="job-where">Leeds · Hybrid</span></div>
+          <div>
+            <h3>Product Developer · <span class="co">AND Digital</span></h3>
+            <ul>
+              <li>Worked for numerous clients in cross-functional teams — Sky was one of them — delivering products from discovery through to release.</li>
+              <li>Built numerous React web apps alongside React Native mobile apps, plus internal apps and tools for client and AND Digital teams.</li>
+              <li>Conducted React training for engineers, and helped new team members get up to speed on client engagements.</li>
+              <li>Owned features end to end — technical design, API integration, testing and release — with designers and product owners.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job reveal">
+          <div class="job-when">Nov 2018 — Jul 2020<br /><span class="job-where">Leeds, West Yorkshire</span></div>
+          <div>
+            <h3>Associate · <span class="co">AND Digital</span></h3>
+            <ul>
+              <li>Built production features across client engagements with a test-driven approach, integrating REST APIs into React web and React Native products.</li>
+              <li>Grew from associate to product developer through multi-client delivery and engineering craft.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job reveal">
+          <div class="job-when">Mar 2018 — Nov 2018<br /><span class="job-where">York, United Kingdom</span></div>
+          <div>
+            <h3>Node.js / React Developer · <span class="co">The Distance</span></h3>
+            <ul>
+              <li>Built Node.js services and React front ends supporting client mobile apps at a UK app agency.</li>
+              <li>Worked test-first, with REST API design at the centre of the role.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job reveal">
+          <div class="job-when">Aug 2017 — Feb 2018<br /><span class="job-where">Manchester, United Kingdom</span></div>
+          <div>
+            <h3>Software Developer (Trainee) · <span class="co">Northcoders</span></h3>
+            <ul>
+              <li>Intensive, project-based training in full-stack JavaScript development.</li>
+              <li>Where the test-driven habits and API-first thinking started — both still central to how I work.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="recs reveal">
+        <h3 class="recs-title">What colleagues say</h3>
+        <div class="recs-grid">
+          <article class="rec-card">
+            <span class="rec-mark">Recommendation · 2024</span>
+            <p>Mentored Umair early in his career and worked with him again at AND Digital — praising his attention to detail, his focus on client requirements and user experience, and his expertise across the React ecosystem.</p>
+            <div class="rec-who"><div class="r-name">Mark Wilcox</div><div class="r-role">Principal Engineer · 2024</div></div>
+          </article>
+          <article class="rec-card">
+            <span class="rec-mark">Recommendation · 2024</span>
+            <p>Joined a new team at Sky working across multiple agile teams and found Umair instrumental in getting him up to speed — a senior developer and a core part of the group who helped other team members.</p>
+            <div class="rec-who"><div class="r-name">Peter Hamilton</div><div class="r-role">Full-stack Ruby Developer · 2024</div></div>
+          </article>
+          <article class="rec-card">
+            <span class="rec-mark">Recommendation · 2022</span>
+            <p>Consistently high-quality code, good code reviews and thorough testing, with excellent communication — helpful to the team and to stakeholders alike.</p>
+            <div class="rec-who"><div class="r-name">Sam Durrant</div><div class="r-role">Senior Product Developer · 2022</div></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="sec-idx">03</span><h2>Skills &amp; expertise</h2></div>
+      <p class="sec-lede reveal">One ecosystem, gone deep on — web and mobile. Everything below is in daily use: no logo soup, no percentage bars.</p>
+      <div class="cap-grid">
+        <article class="cap-card reveal">
+          <div class="cap-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+          <h3>React &amp; React Native</h3>
+          <div class="cap-depth">Core specialism · 8+ years</div>
+          <p>Numerous React web apps and cross-platform mobile apps from one skill set — architecture, navigation, gestures and animation that feel right on every surface, with predictable state underneath.</p>
+          <div class="tag-row"><span class="tag">React</span><span class="tag">React Native</span><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Expo</span><span class="tag">Redux</span><span class="tag">Zustand</span></div>
+        </article>
+        <article class="cap-card reveal">
+          <div class="cap-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3M12 8v8M9 11l3-3 3 3"/></svg></div>
+          <h3>iOS &amp; Android</h3>
+          <div class="cap-depth">Native where it counts</div>
+          <p>Native modules and platform-specific optimisation when cross-platform needs a hand — plus the store release process on both sides.</p>
+          <div class="tag-row"><span class="tag">Native modules</span><span class="tag">App Store</span><span class="tag">Google Play</span></div>
+        </article>
+        <article class="cap-card reveal">
+          <div class="cap-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v3M8.5 21l3.5-2 3.5 2"/><path d="M8 12l2.5-3 2 2L15 8"/></svg></div>
+          <h3>Training &amp; mentoring</h3>
+          <div class="cap-depth">Taught it, not just shipped it</div>
+          <p>Conducted React training at AND Digital and helped engineers get productive on new teams — clear explanations, thorough code reviews, and onboarding that sticks.</p>
+          <div class="tag-row"><span class="tag">React training</span><span class="tag">Mentoring</span><span class="tag">Code reviews</span><span class="tag">Onboarding</span></div>
+        </article>
+        <article class="cap-card reveal">
+          <div class="cap-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></div>
+          <h3>UI &amp; interaction</h3>
+          <div class="cap-depth">Pixel-faithful, motion-aware</div>
+          <p>Designs implemented faithfully, with animation and gesture work that respects both the platform and the user.</p>
+          <div class="tag-row"><span class="tag">Animation</span><span class="tag">Gestures</span><span class="tag">Accessibility</span></div>
+        </article>
+        <article class="cap-card reveal">
+          <div class="cap-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
+          <h3>Backend integration</h3>
+          <div class="cap-depth">APIs, realtime, offline</div>
+          <p>Robust data layers against real-world networks — caching, retries and realtime updates handled properly, not hopefully.</p>
+          <div class="tag-row"><span class="tag">REST</span><span class="tag">GraphQL</span><span class="tag">Node.js</span><span class="tag">Firebase</span><span class="tag">WebSockets</span><span class="tag">AWS</span><span class="tag">GCP</span></div>
+        </article>
+        <article class="cap-card reveal">
+          <div class="cap-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <h3>Testing, CI/CD &amp; performance</h3>
+          <div class="cap-depth">Ship with confidence</div>
+          <p>End-to-end test architecture, automated pipelines and performance profiling — the unglamorous work that makes releases boring.</p>
+          <div class="tag-row"><span class="tag">Jest</span><span class="tag">Detox</span><span class="tag">Maestro</span><span class="tag">Fastlane</span><span class="tag">GitHub Actions</span><span class="tag">Scrum</span><span class="tag">Agile</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section alt" id="about">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="sec-idx">04</span><h2>About</h2></div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>
+            I&rsquo;m a <strong>senior engineer with 8+ years of experience</strong> building
+            high-performance products for mobile and web. Working across
+            <strong>React Native and React</strong>, I&rsquo;ve delivered apps that serve
+            <strong>millions of users</strong> on iOS, Android and the web.
+          </p>
+          <p>
+            My path runs from an agency in York to nearly seven years at
+            <strong>AND Digital</strong> in Leeds, working for numerous clients — Sky
+            among them — across React web apps, React Native apps and internal
+            tools, and conducting React training along the way. I&rsquo;m now a Senior
+            Mobile Application Engineer at <strong>Hive</strong>.
+          </p>
+          <p>
+            Engineering wasn&rsquo;t the first plan: I studied towards the ACCA at
+            BPP University (part-qualified, 2012–2014) before changing direction
+            into software — a background that still shows in how carefully I
+            reason about a problem before building the answer.
+          </p>
+          <p>
+            I care about clean architecture, beautiful interfaces and seamless user
+            experiences — and about the engineering underneath: test architecture,
+            release pipelines and performance work that keeps a product healthy long
+            after launch day.
+          </p>
+          <div class="about-facts">
+            <div class="fact"><div class="f-lbl">Name</div><div class="f-val">Umair Ahmed</div></div>
+            <div class="fact"><div class="f-lbl">Location</div><div class="f-val">Leeds, England, UK</div></div>
+            <div class="fact"><div class="f-lbl">Current role</div><div class="f-val">Senior Mobile Application Engineer, Hive</div></div>
+            <div class="fact"><div class="f-lbl">Focus</div><div class="f-val">React · React Native · TypeScript</div></div>
+            <div class="fact"><div class="f-lbl">Credentials</div><div class="f-val">Professional Scrum Master I (PSM I, Scrum.org) · Node Congress</div></div>
+            <div class="fact"><div class="f-lbl">Languages</div><div class="f-val">English · Urdu</div></div>
+          </div>
+        </div>
+        <div class="terminal reveal" aria-label="Terminal summary of Umair's profile">
+          <div class="term-head" aria-hidden="true"><i></i><i></i><i></i><span>umair@dev: ~</span></div>
+          <div class="term-body" id="termBody">
+            <span class="line"><span class="prompt">$</span> whoami</span>
+            <span class="line out"><b>Umair Ahmed</b> — Senior Mobile Application Engineer</span>
+            <span class="line"><span class="prompt">$</span> cat stack.txt</span>
+            <span class="line out">React · React Native · TypeScript · iOS · Android · Web</span>
+            <span class="line"><span class="prompt">$</span> uptime</span>
+            <span class="line out">8+ years · 50+ apps · 10M+ users reached</span>
+            <span class="line"><span class="prompt">$</span> echo $CURRENT_ROLE</span>
+            <span class="line out">Hive — senior mobile engineering, remote UK</span>
+            <span class="line"><span class="prompt">$</span> cat credentials.txt</span>
+            <span class="line out">PSM I (Scrum.org) · English / Urdu · Leeds, UK</span>
+            <span class="line"><span class="prompt">$</span> <span class="term-cursor" aria-hidden="true"></span></span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ====== FOOTER ====== -->
-  <footer class="footer" role="contentinfo">
-    <div class="container footer-inner">
-      <p class="footer-text">© <span id="currentYear"></span> Umair. Crafted with ❤️</p>
-      <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
-      </button>
+  <!-- ================= NOTES ================= -->
+  <section class="section" id="notes">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="sec-idx">05</span><h2>Notes &amp; thinking</h2></div>
+      <p class="sec-lede reveal">Topics I&rsquo;m actively researching and writing about — the hard mobile problems that don&rsquo;t fit in a skills grid.</p>
+      <div class="notes-grid">
+        <article class="note-card reveal">
+          <span class="n-tag">Testing architecture</span>
+          <h3>React Native E2E testing that teams actually trust</h3>
+          <p>Maestro versus Detox-style runners, mock-server patterns for a full test suite, and how to gate CI — nightly, per-PR, or both — without slowing delivery to a crawl.</p>
+        </article>
+        <article class="note-card reveal">
+          <span class="n-tag">Performance</span>
+          <h3>Keeping the JS thread honest</h3>
+          <p>Profiling real devices, finding the renders and bridges that steal frames, and the optimisation work that makes a cross-platform app feel genuinely native.</p>
+        </article>
+        <article class="note-card reveal">
+          <span class="n-tag">Product engineering</span>
+          <h3>Cross-platform without the lowest common denominator</h3>
+          <p>Where to share code, where to go native, and how to structure a React Native codebase so iOS and Android both feel like first-class citizens.</p>
+        </article>
+      </div>
     </div>
-  </footer>
+  </section>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-  <script src="script.js" defer></script>
+  <!-- ================= CONTACT ================= -->
+  <section class="section alt" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="sec-idx">06</span><h2>Contact</h2></div>
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="contact-big">Have a project in mind,<br />or just want to talk<br /><span class="accent">React, web or mobile?</span></p>
+          <div class="email-row">
+            <a class="email-link" href="mailto:hello@umair.dev">hello@umair.dev</a>
+            <button class="copy-btn" id="copyEmail" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy email
+            </button>
+          </div>
+          <div class="social-list">
+            <a href="https://www.linkedin.com/in/umair170/" target="_blank" rel="noopener">
+              <span class="s-name">LinkedIn</span><span class="s-handle">linkedin.com/in/umair170</span>
+              <span class="s-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://github.com/ahmedu007" target="_blank" rel="noopener">
+              <span class="s-name">GitHub</span><span class="s-handle">github.com/ahmedu007</span>
+              <span class="s-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://x.com/umair170" target="_blank" rel="noopener">
+              <span class="s-name">X</span><span class="s-handle">x.com/umair170</span>
+              <span class="s-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <form class="form-card reveal" id="contactForm" novalidate>
+          <h3>Send a message</h3>
+          <p class="f-note">This opens your email app with everything filled in — no account, no form backend.</p>
+          <div class="field">
+            <label for="fName">Your name</label>
+            <input id="fName" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="field">
+            <label for="fSubject">Subject</label>
+            <input id="fSubject" name="subject" type="text" placeholder="A mobile project, a role, a question…" required />
+          </div>
+          <div class="field">
+            <label for="fMessage">Message</label>
+            <textarea id="fMessage" name="message" placeholder="Tell me a little about it…" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">
+            Send via email
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-in">
+    <span class="wordmark">umair<span class="dot">.</span></span>
+    <span>© <span id="year">2026</span> Umair Ahmed · Leeds, England, UK · English / Urdu</span>
+    <nav aria-label="Footer">
+      <a href="#work">Work</a><a href="#experience">Experience</a>
+      <a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+
+<!-- command palette -->
+<div class="palette-backdrop" id="paletteBackdrop">
+  <div class="palette" role="dialog" aria-modal="true" aria-label="Command palette">
+    <input id="paletteInput" type="text" placeholder="Jump to a section, or type a command…" autocomplete="off" aria-label="Search commands" />
+    <ul id="paletteList" role="listbox" aria-label="Commands"></ul>
+    <div class="palette-foot"><span>↑↓ navigate</span><span>↵ select</span><span>esc close</span></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js?v=2026-12-19"></script>
 </body>
 </html>

@@ -1,29 +1,27 @@
-# Umair — Senior Mobile Developer
+# Umair Ahmed — Senior Engineer, React Native & React
 
-Umair is a Senior Mobile Application Engineer with 8+ years of experience building high-performance, cross-platform mobile applications using React Native, iOS, and Android platforms.
+Umair Ahmed is a Senior Mobile Application Engineer at Hive, based in Leeds, England, United Kingdom, with 8+ years of experience building mobile and web products.
 
 ## About
 
-Umair specialises in crafting exceptional mobile experiences that serve millions of users. He has delivered 50+ apps across iOS and Android with a strong focus on clean architecture, beautiful UI/UX, and seamless user experiences.
+Umair builds React Native apps and React web apps. At AND Digital he worked for numerous clients (Sky was one of them), building React Native apps, numerous React web apps and internal apps/tools, and conducted React training. He has delivered 50+ apps reaching 10M+ users.
 
 ## Skills & Expertise
 
-- **React Native** — Cross-platform mobile app development with native performance (95%)
-- **JavaScript / TypeScript** — Modern ES6+, type-safe development (92%)
-- **iOS & Android** — Native modules, platform-specific optimisations (88%)
-- **State Management** — Redux, MobX, Context API, Zustand (90%)
-- **UI/UX Design** — Pixel-perfect implementations, animations, gestures (85%)
-- **Backend Integration** — REST APIs, GraphQL, Firebase, WebSockets (87%)
-- **CI/CD & Testing** — Jest, Detox, Fastlane, GitHub Actions (82%)
-- **Performance** — Profiling, optimisation, memory management (89%)
+- **React Native** — cross-platform mobile apps for iOS and Android
+- **React & Next.js** — web apps and internal tools
+- **TypeScript & JavaScript**
+- **Node.js**
+- **AWS & GCP**
+- **Scrum** — Professional Scrum Master I (PSM I, Scrum.org)
 
 ## Professional Experience
 
-- **Senior Mobile Application Engineer** at Hive — May 2025 – Present (Remote, United Kingdom)
-- **Product Developer** at AND Digital — Jul 2020 – May 2025 (Leeds, Hybrid)
-- **Associate** at AND Digital — Nov 2018 – Jul 2020 (Leeds, West Yorkshire)
-- **NodeJS / ReactJS Developer** at The Distance — Mar 2018 – Nov 2018 (York, United Kingdom)
-- **Software Developer (Trainee)** at Northcoders — Aug 2017 – Feb 2018 (Manchester, United Kingdom)
+- **Senior Mobile Application Engineer** at Hive — May 2025 – Present
+- **Product Developer** at AND Digital — Jul 2020 – May 2025 (Leeds)
+- **Associate** at AND Digital — Nov 2018 – Jul 2020 (Leeds)
+- **Node.js / React Developer** at The Distance — Mar 2018 – Nov 2018 (York)
+- **Software Developer (Trainee)** at Northcoders — Aug 2017 – Feb 2018 (Manchester)
 
 ## Contact & Links
 
