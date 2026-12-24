@@ -8,7 +8,8 @@ Personal portfolio for Umair Ahmed ([umair.dev](https://umair.dev)), Senior Mobi
 - **Live component playground** — an interactive design-system concept in a phone frame: accent, corner radius, density, button variants and dark/light preview with a live token readout.
 - **Command palette** — ⌘K / Ctrl+K to jump around the site and switch accent.
 - **Selected work, experience, skills and colleague recommendations.**
-- **Contact** — visible email address with copy button; the form composes a pre-filled email in the visitor's own mail app (mailto), there is no server-side form handler.
+- **Contact** — visible email address with copy button; the form posts to Web3Forms (free tier) and lands in Umair's inbox, with a honeypot for bots and a plain-HTML fallback if JavaScript is off.
+- **Console greeting** — a styled hello for anyone who opens devtools, pointing them at PageSpeed Insights.
 
 ## Structure
 

@@ -1,5 +1,26 @@
 (function(){
   "use strict";
+
+  /* hello, console snooper */
+  var accent = getComputedStyle(document.documentElement)
+    .getPropertyValue("--accent").trim() || "#ff7a59";
+  console.log(
+    "%c👋 Oh heyy! Nice to see you here.\n" +
+    "%cAre you a fellow dev? A recruiter? Either way, welcome in.\n\n" +
+    "%cWhilst you're here, why not check the Lighthouse score? 😄\n" +
+    "%cRun it through PageSpeed Insights: https://pagespeed.web.dev/analysis?url=https://umair.dev\n\n" +
+    "%cThis site is plain HTML, CSS and JavaScript. No framework, no build step.\n" +
+    "%cTry ⌘K / Ctrl+K, or pick a different accent from the dots in the header.\n\n" +
+    "%cSay hello: hello@umair.dev · github.com/ahmedu007",
+    "font-size:16px;font-weight:800;color:" + accent,
+    "font-size:13px;line-height:1.6",
+    "font-size:13px;line-height:1.6",
+    "font-size:12px;line-height:1.6;font-family:monospace;color:" + accent,
+    "font-size:12px;line-height:1.6;opacity:.75",
+    "font-size:12px;line-height:1.6;opacity:.75",
+    "font-size:13px;line-height:1.6;font-weight:600"
+  );
+
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* year */
@@ -215,20 +236,55 @@
     document.body.removeChild(a);
   }
 
-  /* ---------- contact form -> mailto ---------- */
-  document.getElementById("contactForm").addEventListener("submit", function(ev){
+  /* ---------- contact form -> Web3Forms ---------- */
+  var contactForm = document.getElementById("contactForm");
+  var fStatus = document.getElementById("fStatus");
+  var fSubmit = document.getElementById("fSubmit");
+  var fSubmitLabel = fSubmit.innerHTML;
+  contactForm.addEventListener("submit", function(ev){
     ev.preventDefault();
     var name = document.getElementById("fName").value.trim();
+    var email = document.getElementById("fEmail").value.trim();
     var subject = document.getElementById("fSubject").value.trim();
     var message = document.getElementById("fMessage").value.trim();
     if (!name || !subject || !message){
-      showToast("Add your name, a subject and a message first.");
+      fStatus.textContent = "Add your name, a subject and a message first.";
       return;
     }
-    var body = message + "\n\n— " + name;
-    openMailto("mailto:hello@umair.dev?subject=" +
-      encodeURIComponent(subject) + "&body=" + encodeURIComponent(body));
-    showToast("Opening your email app…");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      fStatus.textContent = "That email address doesn't look right — I need it to reply to you.";
+      document.getElementById("fEmail").focus();
+      return;
+    }
+    fSubmit.disabled = true;
+    fSubmit.textContent = "Sending…";
+    fStatus.textContent = "";
+    fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({
+        access_key: contactForm.querySelector("[name=access_key]").value,
+        name: name,
+        email: email,
+        subject: subject,
+        message: message,
+        from_name: name + " via umair.dev",
+        botcheck: contactForm.querySelector("[name=botcheck]").checked
+      })
+    }).then(function(res){ return res.json(); }).then(function(data){
+      if (data && data.success){
+        contactForm.reset();
+        fStatus.textContent = "Sent — thanks, I'll get back to you soon.";
+        showToast("Message sent");
+      } else {
+        throw new Error("Web3Forms rejected the submission");
+      }
+    }).catch(function(){
+      fStatus.textContent = "That didn't go through. Email me directly at hello@umair.dev instead.";
+    }).then(function(){
+      fSubmit.disabled = false;
+      fSubmit.innerHTML = fSubmitLabel;
+    });
   });
 
   /* ---------- command palette ---------- */

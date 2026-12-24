@@ -462,6 +462,9 @@ h2{margin:0;font-size:clamp(1.9rem,4.4vw,2.7rem);font-weight:900;letter-spacing:
 }
 .field textarea{min-height:130px;resize:vertical}
 .field input:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.form-card .btn[disabled]{opacity:.6;cursor:wait;transform:none}
+.f-status{color:var(--muted);font-size:.92rem;margin:14px 0 0;min-height:1.4em}
+.f-status:empty{margin:0;min-height:0}
 
 footer.site{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 .footer-in{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;color:var(--muted);font-size:.92rem}

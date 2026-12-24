@@ -26,7 +26,7 @@ try {
   }
 } catch (e) { /* storage unavailable: coral default applies */ }
 </script>
-<link rel="stylesheet" href="styles.css?v=2026-12-19" />
+<link rel="stylesheet" href="styles.css?v=2026-12-24" />
 </head>
 <body>
 <header class="site">
@@ -597,12 +597,18 @@ try {
             </a>
           </div>
         </div>
-        <form class="form-card reveal" id="contactForm" novalidate>
+        <form class="form-card reveal" id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+          <input type="hidden" name="access_key" value="1558a22a-ae38-431e-8588-1521907b0ff9" />
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <h3>Send a message</h3>
-          <p class="f-note">This opens your email app with everything filled in — no account, no form backend.</p>
+          <p class="f-note">This goes straight to my inbox. Prefer your own email app? Write to hello@umair.dev.</p>
           <div class="field">
             <label for="fName">Your name</label>
             <input id="fName" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="field">
+            <label for="fEmail">Your email</label>
+            <input id="fEmail" name="email" type="email" autocomplete="email" placeholder="jane@example.com" required />
           </div>
           <div class="field">
             <label for="fSubject">Subject</label>
@@ -612,10 +618,11 @@ try {
             <label for="fMessage">Message</label>
             <textarea id="fMessage" name="message" placeholder="Tell me a little about it…" required></textarea>
           </div>
-          <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">
-            Send via email
+          <button class="btn btn-primary" id="fSubmit" type="submit" style="width:100%;justify-content:center">
+            Send message
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
           </button>
+          <p class="f-status" id="fStatus" role="status" aria-live="polite"></p>
         </form>
       </div>
     </div>
@@ -645,6 +652,6 @@ try {
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="script.js?v=2026-12-19"></script>
+<script src="script.js?v=2026-12-24"></script>
 </body>
 </html>
