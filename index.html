@@ -16,6 +16,10 @@
 <link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0b0d'/%3E%3Ctext x='30' y='44' font-family='Arial,sans-serif' font-size='38' font-weight='800' fill='%23f4f4f0' text-anchor='middle'%3Eu%3C/text%3E%3Ccircle cx='47' cy='42' r='5' fill='%23ff7a59'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<!-- Preload the two fonts the hero paints with, so they arrive before first
+     paint instead of swapping in afterwards and shifting the layout (CLS). -->
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxI.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2" />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <script>
 /* Restore the visitor's accent before first paint (guarded: sandboxed iframes may block storage). */
@@ -26,7 +30,7 @@ try {
   }
 } catch (e) { /* storage unavailable: coral default applies */ }
 </script>
-<link rel="stylesheet" href="styles.css?v=2026-12-24" />
+<link rel="stylesheet" href="styles.css?v=2026-12-24.2" />
 </head>
 <body>
 <header class="site">
@@ -652,6 +656,6 @@ try {
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="script.js?v=2026-12-24"></script>
+<script src="script.js?v=2026-12-24.2" defer></script>
 </body>
 </html>

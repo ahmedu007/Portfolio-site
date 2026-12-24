@@ -1,3 +1,13 @@
+/* Metric-matched fallback: Arial scaled to Archivo's proportions, so text
+   barely moves if the web font swaps in after first paint. */
+@font-face{
+  font-family:"Archivo Fallback";
+  src:local("Arial"),local("Helvetica Neue"),local("Helvetica");
+  size-adjust:101.4%;
+  ascent-override:86.6%;
+  descent-override:20.7%;
+  line-gap-override:0%;
+}
 :root{
   --bg:#0d0b0d; --bg-2:#121013; --panel:#171419; --panel-2:#1d1a20;
   --line:rgba(244,244,240,.10); --line-strong:rgba(244,244,240,.18);
@@ -5,7 +15,7 @@
   --accent:#ff7a59; --accent-ink:#1a0d08;
   --accent-dim:color-mix(in srgb,var(--accent) 12%,transparent);
   --radius:18px; --header-h:68px;
-  --font:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font:"Archivo","Archivo Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 /* Accent options. Everything on the page (and in the phone) reads --accent,

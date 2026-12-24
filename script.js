@@ -8,13 +8,15 @@
     "%c👋 Oh heyy! Nice to see you here.\n" +
     "%cAre you a fellow dev? A recruiter? Either way, welcome in.\n\n" +
     "%cWhilst you're here, why not check the Lighthouse score? 😄\n" +
-    "%cRun it through PageSpeed Insights: https://pagespeed.web.dev/analysis?url=https://umair.dev\n\n" +
+    "%cLast I looked it was 100s across the board — Performance, Accessibility, Best Practices, SEO.\n" +
+    "%cDon't take my word for it: https://pagespeed.web.dev/analysis?url=https://umair.dev\n\n" +
     "%cThis site is plain HTML, CSS and JavaScript. No framework, no build step.\n" +
     "%cTry ⌘K / Ctrl+K, or pick a different accent from the dots in the header.\n\n" +
     "%cSay hello: hello@umair.dev · github.com/ahmedu007",
     "font-size:16px;font-weight:800;color:" + accent,
     "font-size:13px;line-height:1.6",
     "font-size:13px;line-height:1.6",
+    "font-size:13px;line-height:1.6;font-weight:600;color:" + accent,
     "font-size:12px;line-height:1.6;font-family:monospace;color:" + accent,
     "font-size:12px;line-height:1.6;opacity:.75",
     "font-size:12px;line-height:1.6;opacity:.75",
