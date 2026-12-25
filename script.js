@@ -54,6 +54,15 @@
     }
   }
   document.getElementById("copyEmail").addEventListener("click", copyEmail);
+  document.querySelectorAll("[data-copy]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var text = btn.getAttribute("data-copy");
+      function done(){ showToast("Copied — " + text); }
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done, function(){ showToast(text); });
+      } else { showToast(text); }
+    });
+  });
 
   /* mobile menu */
   var menu = document.getElementById("mobileMenu");
