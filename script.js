@@ -337,7 +337,14 @@
       var hint = document.createElement("span"); hint.className = "p-hint"; hint.textContent = cmd.hint;
       btn.appendChild(label); btn.appendChild(hint);
       btn.addEventListener("click", function(){ closePalette(); cmd.run(); });
-      btn.addEventListener("mouseenter", function(){ activeIdx = i; renderPalette(); });
+      /* Hover only moves the highlight. Re-rendering here would destroy the
+         button under the cursor and rebuild it, so the click never lands. */
+      btn.addEventListener("mouseenter", function(){
+        activeIdx = i;
+        pList.querySelectorAll("li").forEach(function(item, j){
+          item.classList.toggle("active", j === i);
+        });
+      });
       li.appendChild(btn);
       pList.appendChild(li);
     });
